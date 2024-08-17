@@ -1,3 +1,7 @@
+# SequenceForge-Lite Usage Guide
+
+<img src="https://github.com/iliapopov17/SequenceForge-Lite/blob/main/imgs/SeqForgeLite_simple.png" width = 20%/>
+
 ## Installation
 
 ```bash
