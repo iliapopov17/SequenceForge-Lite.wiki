@@ -1,6 +1,7 @@
 # SequenceForge-Lite Usage Guide
 
-<img src="https://github.com/iliapopov17/SequenceForge-Lite/blob/main/imgs/SeqForgeLite_simple.png" width = 20%/>
+<img src="https://github.com/iliapopov17/SequenceForge-Lite/blob/main/imgs/SFL_simple_light.png#gh-light-mode-only" width = 20%/>
+<img src="https://github.com/iliapopov17/SequenceForge-Lite/blob/main/imgs/SFL_simple_dark.png#gh-dark-mode-only" width = 20%/>
 
 ## Installation
 
